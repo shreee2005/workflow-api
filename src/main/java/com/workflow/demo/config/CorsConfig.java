@@ -13,7 +13,7 @@ import java.util.List;
 @Configuration
 public class CorsConfig {
 
-    @Value("${app.cors.allowed-origins:http://localhost:3001,http://localhost:5173,https://workflow-ui-eight.vercel.app}")
+    @Value("${app.cors.allowed-origins:http://localhost:3002,http://localhost:5173,https://workflow-ui-eight.vercel.app}")
     private String allowedOrigins;
 
     @Bean

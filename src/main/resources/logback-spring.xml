@@ -43,7 +43,7 @@
             <!-- Use host.docker.internal when this application itself runs in Docker. -->
             <url>http://host.docker.internal:8086/api/v1/logs</url>
             <serviceId>${APP_NAME}</serviceId>
-            <apiKey>4f025ff6-fdd5-4522-9cd8-e947515c5390</apiKey>
+            <apiKey>453f40e2-97eb-4345-9e30-6d383d594d68</apiKey>
             <format>JSON</format>
         </appender>
 
